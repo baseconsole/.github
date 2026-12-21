@@ -4,6 +4,9 @@
 
 **Infrastructure for the next generation of autonomous AI agents.**
 
+📦 **SDKs:** `npm install @baseconsole/sdk` &middot; `pip install baseconsole`
+🐳 **Self-host:** `docker pull ghcr.io/baseconsole/server`
+
 AI agents are becoming more capable, but the infrastructure they depend on remains fragmented.
 
 Developers need secure execution, persistent memory, reliable state management and enforceable resource limits.
